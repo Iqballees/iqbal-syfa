@@ -6,7 +6,7 @@
 <title>Undangan Iqbal dan Syfa</title>
 <meta name="claude:search" content="Undangan pernikahan web minimalis bergaya aplikasi streaming film untuk layar HP. Dibuka dengan intro logo merah, lalu foto penuh layar, deretan poster berjudul plesetan film romantis Indonesia, pemutar kisah pasangan, jadwal akad dan resepsi, konfirmasi hadir lewat WhatsApp, serta ulasan tamu dengan rating jempol. Latar hitam dengan aksen merah.">
 <meta property="og:title" content="Undangan pernikahan Iqbal &amp; Syfa">
-<meta property="og:description" content="Tayang 12 Juni 2027, hanya di pelaminan">
+<meta property="og:description" content="Tayang 4 Juli 2027, hanya di pelaminan">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iqballees.github.io/iqbal-syfa/">
 <meta property="og:image" content="https://iqballees.github.io/iqbal-syfa/img/5.jpg">
@@ -66,10 +66,14 @@ section>h2{margin-bottom:26px}
 .duo p{position:absolute;inset:auto var(--pad) 0;font-size:14px;line-height:1.4;color:var(--dim)}.duo b{display:block;font:400 50px/1 "Bebas Neue",Impact;color:#fff}
 .duo div:last-child p{text-align:right}
 
-#date{font-size:clamp(84px,27vw,190px);line-height:.82;margin:0 0 14px}
-.ev{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:26px var(--pad)}
-.ev h3{font-size:36px}.ev .bb{font-size:36px;text-align:right}
-.ev p{color:var(--dim)}.ev .lk{grid-column:1/-1;display:flex;gap:26px}.ev a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+#acara{min-height:calc(100svh - 84px);display:flex;flex-direction:column;justify-content:center;padding:0 var(--pad) 90px}
+#date{margin:0 0 10px;padding:0;font-size:calc((100vw - 2*var(--pad))*.588);line-height:.78;white-space:nowrap;letter-spacing:-.012em;padding-top:.06em;color:transparent;background:url(img/5.jpg) 50% var(--y,70%)/118% auto;-webkit-background-clip:text;background-clip:text}
+.rw{display:flex;justify-content:space-between;gap:16px;font-weight:500}
+.jalur{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:46px 0 16px}
+.jalur i{height:4px;border-radius:2px;background:linear-gradient(var(--red),var(--red)) 0/var(--f,0%) 100% no-repeat #3a3a3a}
+.bab{display:grid;grid-template-columns:1fr 1fr;gap:5px}.bab b,.bab span{display:block}.bab b{font-weight:600;font-size:18px}.bab span{font-size:15px;color:var(--dim)}
+.lok{margin:46px 0 24px}.lok h3{font-size:clamp(38px,10.5vw,64px);margin-bottom:8px}
+#acara .two{max-width:420px}
 
 form{display:grid;gap:28px;padding:0 var(--pad);margin-top:30px;max-width:640px}
 label,legend{font-size:14px;color:var(--dim);display:block;padding:0}
@@ -136,7 +140,7 @@ dialog{border:0;padding:0;color:#fff;max-width:none;max-height:none;background:#
  #hero .t{inset:0 auto 0 0;width:56%;align-content:center;justify-items:start;text-align:left}
  #hero h1{font-size:clamp(84px,11vw,190px)}
  .duo{padding:0 var(--pad);max-width:820px;margin:auto}.duo b{font-size:80px}.duo p{font-size:16px}
- #acara,#hadir,#ulasan-tamu{max-width:900px;margin:auto}#ulist{grid-template-columns:1fr 1fr;gap:40px 48px}.ev{padding-inline:var(--pad)}
+ #hadir,#ulasan-tamu{max-width:900px;margin:auto}#acara{max-width:calc(820px + 2*var(--pad));margin:auto}#date{font-size:380px}#ulist{grid-template-columns:1fr 1fr;gap:40px 48px}
  .bd{margin-top:-80px}
 }
 @media(max-height:620px){#hero h1{font-size:min(19vw,72px)}#hero .t{gap:7px;padding-bottom:22px}}
@@ -152,7 +156,7 @@ dialog{border:0;padding:0;color:#fff;max-width:none;max-height:none;background:#
   <div class="t">
     <p id="tamu">Anda diundang</p>
     <h1>Iqbal &amp; Syfa</h1>
-    <p>Tayang 12 Juni 2027, hanya di pelaminan</p>
+    <p>Tayang 4 Juli 2027, hanya di pelaminan</p>
     <div class="two"><button class="b w" id="go"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.500v17l14-8.500z"/></svg>Putar kisah</button><button class="b" data-go="acara">Lihat acara</button></div>
   </div>
 </div>
@@ -162,11 +166,14 @@ dialog{border:0;padding:0;color:#fff;max-width:none;max-height:none;background:#
     <div><img src="img/naruto.jpg" alt="Foto Iqbal"><p><b>Iqbal</b>Nama orang tua menyusul</p></div>
     <div><img src="img/hinata.jpg" alt="Foto Syfa"><p><b>Syfa</b>Nama orang tua menyusul</p></div>
   </div></section>
-  <section id="acara"><div class="tx"><p class="bb" id="date">12 Juni 2027</p><p id="count" class="dim" role="timer"></p></div>
-    <div style="margin-top:30px">
-    <article class="ev"><h3>Akad nikah</h3><span class="bb">08.00</span><p>Gedung Serbaguna, Bandung</p><p>sampai 10.00</p><div class="lk"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gedung+Serbaguna+Bandung">Buka peta</a><a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Akad+nikah+Iqbal+dan+Syfa&dates=20270612T010000Z/20270612T030000Z&location=Gedung+Serbaguna,+Bandung">Ingatkan saya</a></div></article>
-    <article class="ev"><h3>Resepsi</h3><span class="bb">11.00</span><p>Gedung Serbaguna, Bandung</p><p>sampai 14.00</p><div class="lk"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gedung+Serbaguna+Bandung">Buka peta</a><a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Resepsi+Iqbal+dan+Syfa&dates=20270612T040000Z/20270612T070000Z&location=Gedung+Serbaguna,+Bandung">Ingatkan saya</a></div></article>
-    </div></section>
+  <section id="acara">
+    <h2 id="date" aria-label="4 Juli 2027">4 Juli</h2>
+    <p class="rw"><span>Minggu, 2027</span><span id="count" class="dim"></span></p>
+    <div class="jalur" aria-hidden="true"><i></i><i></i></div>
+    <div class="bab"><div><b>Akad nikah</b><span>08.00 sampai 10.00</span></div><div><b>Resepsi</b><span>10.00 sampai selesai</span></div></div>
+    <div class="lok"><h3>Kantor Bale Sawala</h3><p class="dim">Jl. Citepus III, dekat Jl. Baladewa Asri<br>Kel. Pajajaran, Kec. Cicendo, Bandung</p></div>
+    <div class="two"><a class="b w" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bale+Sawala+Jalan+Citepus+III+Pajajaran+Cicendo+Bandung">Buka peta</a><a class="b" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Iqbal+dan+Syfa&dates=20270704T010000Z/20270704T030000Z&details=Akad+nikah+08.00+sampai+10.00+WIB,+dilanjutkan+resepsi.&location=Bale+Sawala,+Jl.+Citepus+III,+Pajajaran,+Cicendo,+Bandung">Simpan tanggal</a></div>
+  </section>
   <section id="hadir"><h2 style="margin:0">Pesan kursi Anda</h2>
     <form id="form" novalidate>
       <div><label for="nama">Nama Anda</label><input type="text" id="nama" autocomplete="name" aria-describedby="err"></div>
@@ -190,7 +197,7 @@ dialog{border:0;padding:0;color:#fff;max-width:none;max-height:none;background:#
     <div class="tx"><button class="b" id="umore" hidden>Tampilkan lainnya</button></div>
   </section>
 </main>
-<footer><canvas class="logo" role="img" aria-label="Iqbal & Syfa"></canvas><p>Terima kasih atas doa dan kehadiran Anda.</p><p class="dim" style="font-size:13px">Foto, jadwal, tempat, dan cerita di halaman ini masih contoh.</p></footer>
+<footer><canvas class="logo" role="img" aria-label="Iqbal & Syfa"></canvas><p>Terima kasih atas doa dan kehadiran Anda.</p><p class="dim" style="font-size:13px">Foto dan cerita di halaman ini masih contoh.</p></footer>
 </div>
 
 <dialog id="sheet" aria-labelledby="st"><button class="x" id="sx" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
@@ -203,14 +210,14 @@ dialog{border:0;padding:0;color:#fff;max-width:none;max-height:none;background:#
   <div class="ctl tp"><button class="ic" id="px" aria-label="Tutup pemutar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4l-8 8 8 8"/></svg></button><span id="pt" class="bb"></span></div>
   <div class="ctl bt"><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Posisi pemutaran">
     <button class="ic" id="pb" aria-label="Adegan sebelumnya"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 4v16L8 12zM5 4h2v16H5z"/></svg></button><button class="ic" id="pp" aria-label="Jeda"></button><button class="ic" id="pn" aria-label="Adegan berikutnya"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4v16l11-8zM17 4h2v16h-2z"/></svg></button></div>
-  <div id="end" hidden><p>Kelanjutannya tayang langsung</p><p class="bb">12 Juni 2027</p><button class="b w" id="ey">Saya mau hadir</button><button class="b" id="er">Putar lagi</button></div>
+  <div id="end" hidden><p>Kelanjutannya tayang langsung</p><p class="bb">4 Juli 2027</p><button class="b w" id="ey">Saya mau hadir</button><button class="b" id="er">Putar lagi</button></div>
 </dialog>
 
 <script>
 {
 /* ========== YANG BISA DIGANTI ========== */
 const MEREK = 'IQBAL & SYFA';
-const AKAD = new Date('2027-06-12T08:00:00+07:00');
+const AKAD = new Date('2027-07-04T08:00:00+07:00');
 const NOMOR_WA = '';  // format 62812xxxxxxx. Kosong = tamu memilih kontak sendiri.
 const URL_ULASAN = 'https://script.google.com/macros/s/AKfycbz_5GNT1zL6YrEvSflLCq9XpPbBEXLa3gmQ5yKzfiu84VQKaldZChaILnbal03hkELTSA/exec';  // alamat aplikasi web dari kode-google-sheet.gs (diakhiri /exec). Kosong = mode contoh.
 const FILM = [
@@ -289,12 +296,13 @@ $('rail').addEventListener('scroll',sekali(geser),{passive:true});
 $('rail').addEventListener('keydown',e => { const d = {ArrowRight:1,ArrowLeft:-1}[e.key]; if (d) { e.preventDefault(); $('rail').scrollBy({left:d*(kartu[0].offsetWidth+14),behavior:still.matches?'auto':'smooth'}) } });
 
 /* ---------- Gerak mengikuti gulir ---------- */
-const im = document.querySelector('#hero .im'), ht = document.querySelector('#hero .t'), duo = [...all('.duo img')], akhir = document.querySelector('footer canvas');
+const im = document.querySelector('#hero .im'), ht = document.querySelector('#hero .t'), duo = [...all('.duo img')], akhir = document.querySelector('footer canvas'), jalur = [...all('.jalur i')];
 function gulir() {
   const y = scrollY, H = innerHeight, p = clamp(y/H); document.querySelector('header').classList.toggle('on',p>.7); $('rs').classList.toggle('on',y>H*.6 && $('hadir').getBoundingClientRect().top>H*.4);
   if (still.matches) return;
   if (p<1 || im.dataset.p!=='1') { im.style.transform = `scale(${(1+p*.16).toFixed(4)})`; im.style.opacity = (1-p*.75).toFixed(3); ht.style.transform = `translateY(${(-p*H*.22).toFixed(1)}px)`; ht.style.opacity = clamp(1-p*2).toFixed(3); ht.style.visibility = p>.5 ? 'hidden' : ''; im.dataset.p = p }
   const r = duo[0].parentNode.getBoundingClientRect(); if (r.top<H && r.bottom>0) { const q = (1-clamp((r.top+r.height)/(H+r.height)))*10; duo.forEach(e => e.style.transform = `translateY(${-q.toFixed(2)}%)`) }
+  const a = $('acara').getBoundingClientRect(); if (a.top<H && a.bottom>0) { const q = clamp((H*.75-a.top)/(H*.95)); $('date').style.setProperty('--y',(88-q*40).toFixed(1)+'%'); jalur[0].style.setProperty('--f',clamp((q-.25)/.3)*100+'%'); jalur[1].style.setProperty('--f',clamp((q-.55)/.45)*100+'%') }
   const g = clamp((H-akhir.parentNode.getBoundingClientRect().top)/Math.min(H*.6,akhir.parentNode.offsetHeight*.95)); akhir.style.transform = `scale(${(1.7-.7*g).toFixed(4)})`; akhir.style.opacity = g.toFixed(3);
 }
 addEventListener('scroll',sekali(gulir),{passive:true}); addEventListener('resize',sekali(() => { gulir(); geser() })); geser(); gulir();
@@ -345,7 +353,7 @@ $('er').onclick = () => putar(0); $('ey').onclick = () => { $('play').close(); k
 document.addEventListener('visibilitychange',() => { if (document.hidden && jalan) setel(false) });
 
 /* ---------- Hitung mundur ---------- */
-const hitung = () => { const s = Math.floor((AKAD-Date.now())/1000); $('count').textContent = s>0 ? `Sabtu, ${Math.floor(s/86400)} hari ${Math.floor(s/3600)%24} jam ${Math.floor(s/60)%60} menit lagi` : 'Sabtu, sudah tayang' };
+const hari = d => Math.floor((d.getTime()+7*36e5)/864e5), hitung = () => { const n = hari(AKAD)-hari(new Date()); $('count').textContent = n>1 ? `${n} hari lagi` : n===1 ? 'besok' : n===0 ? 'hari ini' : 'sudah tayang' };
 hitung(); setInterval(hitung,15000);
 
 /* ---------- Konfirmasi ---------- */
